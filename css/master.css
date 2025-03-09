@@ -1,0 +1,353 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+
+h1,h2,h3{
+    font-family: "Fraunces";
+    font-weight: 700;
+}
+p{
+    font-family: "Barlow";
+    font-weight: 400;
+}
+/* start header */
+header{
+    background: url("../images/desktop/image-header.jpg") no-repeat top center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    position: relative;
+}
+header .links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+header ul{
+    width: 30%;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+header ul a{
+    text-decoration: none;
+    color:#fff;
+    padding: 10px;
+    text-align: center;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+header h1{
+    font-size: 60px;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    line-height: 34px;
+    margin-top: 10%;
+}
+.drop-menu{
+    position: relative;
+    
+}
+.links-dorp-menu{
+    position: absolute;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+background-color: #ffff;
+text-align: center;
+top:50%;
+left: -600%;
+width: 150px;
+}
+.links-dorp-menu a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-bottom:1px solid #eee;
+}
+/* mobile-tablet */
+@media (max-width:767px){
+    header{
+        background-attachment: scroll;
+        height: 100vh;
+    }
+
+    .links ul{
+    display: none;
+}
+header h1{
+    font-size: 34px;
+    text-align: center;
+    margin-top: 50%;
+    margin-left: 17%;
+}
+.arow img{
+    width: 70%;
+}
+.arow{
+   
+    bottom: 0;
+    left: 50%;
+}
+article{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.brand-ternsform{
+}
+}
+/* small screen */
+@media (min-width:768px){
+
+}
+@media (min-width=992px){
+
+}
+@media (min-width=1200){
+    
+}
+.arow{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    animation-name:moveduwn;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+    animation-direction: alternate;
+}
+@keyframes moveduwn {
+    0%{
+        top: 60%;
+    }
+    100%{
+        top: 50%;
+    } 
+}
+/* end header */
+
+.active,header ul a:hover{
+    background-color:#6FCEFF;
+    border-radius:20px;
+    width: fit-content;
+}
+.container{
+    width: 90%;
+    margin: auto;
+    padding: 15px;
+}
+/* start article */
+article{
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns:50% 50%;
+    grid-template-rows: auto;
+}
+.brand-ternsform{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+}
+.standout{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+}
+article img{
+    width: 100%;
+    padding: 0;
+    margin-bottom: -4px;
+}
+article h2{
+font-size: 38px;
+line-height: 34px;
+}
+article p{
+    color: #83828E;
+}
+article .btn{
+    width: fit-content;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-family: "Fraunces";
+    font-weight: 700;
+    padding: 5px;
+    text-align: center;
+}
+article a{
+text-decoration: none;
+color: black;
+}
+article .line{
+    background-color: rgba(250, 212, 0,.5);
+    padding: 5px;
+    border-radius: 10px;
+    margin-top: -9px;
+    width: 150px;
+    transition: background-color 0.3s ease;
+}
+article .line:hover {
+    background-color: hsl(51, 100%, 49%);
+    cursor: pointer;
+}
+article a:hover + .line{
+    background-color: hsl(51, 100%, 49%);
+    cursor: pointer;
+}
+article .line2{
+    background-color: rgba(254, 120, 103,.5);    padding: 5px;
+    border-radius: 10px;
+    margin-top: -9px;
+    width: 150px;
+    transition: background-color 0.3s ease;
+}
+article .line2:hover {
+    background-color:hsl(7, 99%, 70%);
+    cursor: pointer;
+}
+article a:hover + .line2{
+    background-color: hsl(7, 99%, 70%);
+    cursor: pointer;
+}
+article .graphic-disgin{
+    background: url("../images/desktop/image-graphic-design.jpg") no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    padding: 50px;
+}
+.graphic-disgin h3{
+    font-size: 28px;
+    text-transform: capitalize;
+    color: hsl(167, 40%, 24%);
+}
+.graphic-disgin p{
+    color: hsl(167, 40%, 24%);
+    text-align: center;
+    width: 50%;
+}
+article .photography{
+    background: url("../images/desktop/image-photography.jpg") no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    padding: 50px;
+}
+.photography h3{
+    font-size: 28px;
+    text-transform: capitalize;
+    color:  hsl(198, 62%, 26%);
+}
+.photography p{
+    color:  hsl(198, 62%, 26%);
+    text-align: center;
+    width: 50%;
+}
+/* end article */
+/* style for div clintes */
+.clients{
+text-align: center;
+margin-top:100px;
+margin-bottom: 100px;
+}
+.clients h2{
+    font-size: 25px;
+    color: #A7AAAB;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 100px;
+}
+.gorup{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.clint-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.image-clint img{
+    border-radius: 50%;
+    width: 70px;
+}
+.clint-info p{
+    color: #5C5F61;
+    width: 60%;
+}
+.clients-info h3{
+    font-size: 28px;
+    font-weight: 900;
+}
+.clint-info p:last-child{
+    color: #BBBBBB;
+}
+/* end the div clintes */
+/* image gallery */
+.image-gallery{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}
+.image-gallery .image-product img{
+    width: 100%;
+}
+/* start footer */
+footer{
+    background-color:  hsl(168, 34%, 41%);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    margin-top: -4px;
+}
+footer ul{
+    margin-top: 30px;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+footer ul li a{
+    text-decoration: none;
+    color: hsl(212, 27%, 19%);
+    padding: 15px;
+    margin-left: 15px;
+    font-family: "Fraunces";
+    font-weight: 400;
+}
+footer ul li a:hover{
+    color: white;
+    
+}
+/* end footer */
